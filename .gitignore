@@ -1,0 +1,51 @@
+# ===== colcon / ROS 2 =====
+build/
+install/
+log/
+*.egg-info/
+.colcon_ignore
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# ===== File sementara simulasi (Gazebo / RViz2 / ROS) =====
+*.log
+*.bag
+*.db3
+*.mcap
+rosbag2_*/
+.gz/
+core
+core.*
+*.core
+*.pid
+Screenshot*.png
+Screencast*.mp4
+*.mkv
+
+# ===== File sementara / editor / OS =====
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
+.~lock.*#
